@@ -45,7 +45,7 @@ jobs:
       # Vitest escribe las rutas relativas a apps/web; Sonar las resuelve desde la raíz del repo.
       - name: Rutas del lcov desde la raíz del repo
         run: sed -i 's#^SF:#SF:apps/web/#' apps/web/coverage/lcov.info
-      - uses: SonarSource/sonarqube-scan-action@fd88b7d7ccbaefd23d8f36f73b59db7a3d246602 # v6.0.0
+      - uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
       # Quality gate, métricas y problemas graves en el resumen del run y como artefacto (informativo).
       - name: Reporte de Sonar
         if: always() && env.SONAR_TOKEN != ''
